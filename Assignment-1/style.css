@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+h1{
+  display: inline-block;
+  font-family: 'Pacifico', cursive;
+  color: green;
+  font-weight: normal;
+  font-size: 40px;
+  margin: 10px 100px;
+}
+
+.dark-body{
+  background-color: rgb(19, 17, 17);
+  color: white;
+}
+
+.bg-black{
+  background-color: black;
+}
+
+.darkMode{
+  position: absolute;
+  top: 30px;
+  right: 200px;
+  text-decoration: none;
+  color: white;
+  background-color: rgb(7, 7, 7);
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: larger;
+  transition: 1s all;
+}
+.darkMode:hover {
+  background-color: rgba(7, 7, 7, 0.815);
+  color: rgba(255, 255, 255, 0.555);
+}
+
+.lightMode{
+  position: absolute;
+  top: 30px;
+  right: 200px;
+  text-decoration: none;
+  color: black;
+  background-color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: larger;
+  transition: 1s all;
+}
+.lightMode:hover {
+  background-color: rgba(255, 255, 255, 0.603);
+  color: rgba(0, 0, 0, 0.555);
+}
+
+h2{
+  width: 60%;
+  text-align: center;
+  margin: 10px auto;
+}
+
+table, th, td{
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+table{
+  width: 80%;
+  margin: 20px auto;
+}
+
+.border-white{
+  border-color: white;
+}
+
+th{
+  height: 80px;
+  width: 10px;
+  padding: 0 10px;
+  text-align: center;
+}
+td{
+  padding: 0 10px;
+  text-align: center;
+}
+
+footer p{
+  text-align: center;
+  margin-top: 100px;
+  padding: 5px;
+}
